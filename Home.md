@@ -2,6 +2,24 @@ Welcome to the bobctl wiki!
 
 This is the GO ctl, we want to provide for ppl to transparently use a Bill of Behavior in their D2D workflow.
 
+```
+kubectl wait --for=condition=available --timeout=120s deployment/webapp-mywebapp -n webapp
+deployment.apps/webapp-mywebapp condition met
+Deployment is ready. Running Helm tests...
+helm test webapp -n webapp
+NAME: webapp
+LAST DEPLOYED: Wed Jun 11 17:26:06 2025
+NAMESPACE: webapp
+STATUS: deployed
+REVISION: 2
+TEST SUITE:     webapp-mywebapp-test-bob
+Last Started:   Wed Jun 11 17:26:07 2025
+Last Completed: Wed Jun 11 17:26:22 2025
+Phase:          Succeeded
+NOTES:
+Your webapp-mywebapp application is now deployed.
+```
+
 ### Diagram of vendor publication of a BoB 
 
 ```mermaid
