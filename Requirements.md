@@ -20,6 +20,6 @@ bobctl <cmd> --flag <flag_value||flag_default>
 
 I drafting all of the functionality via Makefile, not cli. This is much faster and I can see where the UX would break.  
 
-make storage : some clusters dont have any storageclasses, so thats patched in  
-make kubescape: reads from ./kubescape/values.yaml and deploys that -> this can be overwritten by a user  
-make wipe: remove everything that was installed  
+`make storage` : some clusters dont have any storageclasses, so thats patched in  
+`make kubescape`: reads from ./kubescape/values.yaml and deploys that -> this can be overwritten by a user  
+`make wipe`: remove everything that was installed  
