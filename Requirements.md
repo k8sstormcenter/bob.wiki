@@ -9,7 +9,7 @@ bobctl <cmd> --flag <flag_value||flag_default>
 |          | --nodeagentvalues|use supplied kubescape helm values  |        |
 |          | --remove, -rm    |remove everything you did afterwards| false  |
 |          | --help, -h       |print help dialogue                 |        |
-|||||
+||--no-bob|none|false|
 |||||
 |||||
 |||||
@@ -23,3 +23,4 @@ I drafting all of the functionality via Makefile, not cli. This is much faster a
 `make storage` : some clusters dont have any storageclasses, so thats patched in  
 `make kubescape`: reads from ./kubescape/values.yaml and deploys that -> this can be overwritten by a user  
 `make wipe`: remove everything that was installed  
+`make helm-install --no-bob`: installs app without a bob
