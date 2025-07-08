@@ -33,3 +33,8 @@ need `make dependency-crd` -> we need to implemenet the otpions:
 1) new kubecsape
 2) modify existin kubescape
 3) warn about missing crds , probably misconfig
+
+
+Options:
+`helmfile` TBC  
+`helm of helm` or `umbrella helm`
