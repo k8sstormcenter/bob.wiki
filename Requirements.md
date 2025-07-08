@@ -24,3 +24,12 @@ I drafting all of the functionality via Makefile, not cli. This is much faster a
 `make kubescape`: reads from ./kubescape/values.yaml and deploys that -> this can be overwritten by a user  
 `make wipe`: remove everything that was installed  
 `make helm-install --no-bob`: installs app without a bob
+
+
+
+## If we package kubescape-nodeagent in dependency chart
+
+need `make dependency-crd` -> we need to implemenet the otpions:
+1) new kubecsape
+2) modify existin kubescape
+3) warn about missing crds , probably misconfig
