@@ -37,4 +37,6 @@ need `make dependency-crd` -> we need to implemenet the otpions:
 
 Options:  
 `helmfile` TBC  
-`helm of helm` or `umbrella helm` -> Select as Default
+`helm of helm` or `umbrella helm` -> Select as Default  
+
+`Flux or Argo` -> implement once helm works
