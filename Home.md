@@ -1,6 +1,6 @@
 Welcome to the bobctl wiki!
 
-This is the GO ctl, we want to provide for ppl to transparently use a Bill of Behavior in their D2D workflow.
+Eventually, we wish to provide a CLI and deamonset that transparently hide the bob from an end-user. In this early phase, we will use rapid-prototyping tools/scripts and collect feedback from all sides.
 
 ```
 kubectl wait --for=condition=available --timeout=120s deployment/webapp-mywebapp -n webapp
