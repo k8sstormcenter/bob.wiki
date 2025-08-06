@@ -25,7 +25,7 @@ Your webapp-mywebapp application is now deployed.
 ```mermaid
 sequenceDiagram
     actor vendor
-    participant sc as BoB<br><br>source-controller e.g. Helm
+    participant sc as BoB<br><br>source-controller
     participant ks as BoB<br><br>Profiler e.g. KubeScape
     participant kube as Server e.g. Kubernetes
     participant git as OCI<br><br>registry
@@ -42,3 +42,14 @@ sequenceDiagram
     sc->>sc: 11. sign
     sc->>git: 12. push to registry
 ```
+
+
+In your own words:
+
+As a piece of software nears publication, it will undergo testing.
+
+A vendor may select a suite of tests with known outcomes as `benign behavior or benign traffic` , this is defined as functionality, load and traffic that is expected for this software.
+
+A vendor may also have negative tests and/or security tests, that should `not` occur. 
+
+Now, the way to package those tests into automation can be handled differently and the cloudnative world has a few `ideologies`. We will for now (as we re just getting started) stick to `helm`. We conducted a survey and 80 percent of the audience used it, we assume those that use other tools would still be able to read helm and understand the idea.
