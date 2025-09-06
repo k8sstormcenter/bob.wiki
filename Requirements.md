@@ -1,7 +1,9 @@
 # Proposal SBoB aaS
 <img width="562" height="405" alt="image" src="https://github.com/user-attachments/assets/4fe0ff77-10fb-43db-96b3-db15edd42cc8" />
 
+Build up infrastructure that allows a large matrix test.
 
+OpenSource projects can submit an issue, listing which tests they have (both negative and positive), and we can run the tracers across all the matrix, then generalize the results, superset them into a SBoB . And retest that both anomaly-detection as well as (future) enforcement, actually work (or which parts of the matrix, they dont work)
 
 # Draft: Client side usage:
 
